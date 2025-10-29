@@ -49,7 +49,7 @@ An AI-powered loan decision system that reads a **loan policy PDF**, interprets 
 
 ### 1. Clone the repository
 ```bash
-git clone <repo_url>
+git clone git@github.com:TekuriSaiAkhil/loan-decision-agent.git
 ```
 
 ### 2. Create virtual env and Install dependencies
